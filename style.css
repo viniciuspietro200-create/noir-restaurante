@@ -1,0 +1,479 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #111;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+:root {
+    --black: #111111;
+    --white: #ffffff;
+    --gray: #777777;
+    --light: #f5f5f5;
+}
+
+
+/* CABEÇALHO */
+
+.header {
+    width: 100%;
+    height: 85px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #888;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-menu a:hover {
+    color: #999;
+}
+
+.header-button {
+    background: var(--black);
+    color: #fff;
+    padding: 14px 24px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.header-button:hover,
+.button-dark:hover {
+    background: #444;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* BANNER PRINCIPAL */
+
+.hero {
+    height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background-image: url(
+        'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800'
+    );
+
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .62);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-label,
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5.5vw, 70px);
+    line-height: 1.15;
+    margin: 25px 0;
+    max-width: 800px;
+}
+
+.hero h1 span,
+.contact-content h2 span {
+    color: #c8c8c8;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.button-primary,
+.button-outline,
+.button-dark {
+    display: inline-block;
+    padding: 16px 25px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.button-primary {
+    background: #fff;
+    color: #111;
+}
+
+.button-primary:hover {
+    background: #ddd;
+}
+
+.button-outline {
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.button-outline:hover {
+    background: #fff;
+    color: #111;
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #ddd;
+}
+
+
+/* CARDÁPIO */
+
+.menu-section {
+    padding: 110px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2,
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 18px 0;
+}
+
+.section-heading h2 span,
+.about-text h2 span {
+    color: #888;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.food-card {
+    background: #fff;
+    border: 1px solid #eee;
+    transition: .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.food-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 25px;
+}
+
+.food-info span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+.food-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.food-info p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 44px;
+}
+
+.food-info strong {
+    display: block;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.menu-action {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.button-dark {
+    background: #111;
+    color: #fff;
+}
+
+
+/* SOBRE */
+
+.about-section {
+    background: #f5f5f5;
+    padding: 100px 0;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.about-text .button-dark {
+    margin-top: 15px;
+}
+
+
+/* CONTATO */
+
+.contact-section {
+    background: #111;
+    color: #fff;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 48px);
+    margin: 22px 0;
+}
+
+.contact-content p {
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* RODAPÉ */
+
+.footer {
+    padding: 45px 0;
+    background: #fff;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 15px 0;
+    font-size: 12px;
+    color: #777;
+}
+
+.footer-content > span {
+    font-size: 11px;
+    color: #999;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    .nav-menu {
+        gap: 15px;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+
+    .menu-grid {
+        gap: 15px;
+    }
+
+    .food-card img {
+        height: 190px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        padding: 25px;
+        gap: 25px;
+        border-top: 1px solid #eee;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .hero {
+        height: 570px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-footer {
+        font-size: 7px;
+        gap: 15px;
+    }
+
+    .menu-section {
+        padding: 75px 0;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-card img {
+        height: 250px;
+    }
+
+    .about-section {
+        padding: 70px 0;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .contact-section {
+        padding: 75px 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

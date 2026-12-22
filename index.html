@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NOIR Restaurante. Uma experiência gastronômica única. Conheça nosso cardápio e faça seu pedido.">
+
+    <title>NOIR | Restaurante & Gastronomia</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#inicio" class="logo">NOIR<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio">Início</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a href="#cardapio" class="header-button">
+                Fazer pedido
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-label">
+                    EXPERIÊNCIA GASTRONÔMICA
+                </span>
+
+                <h1>
+                    Mais que uma refeição.<br>
+                    Uma experiência <span>única.</span>
+                </h1>
+
+                <p>
+                    Sabores marcantes, ingredientes selecionados
+                    e uma experiência criada para surpreender.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#cardapio" class="button-primary">
+                        Conheça nosso cardápio
+                    </a>
+
+                    <a href="#sobre" class="button-outline">
+                        Nossa história
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-footer">
+                <span>GASTRONOMIA CONTEMPORÂNEA</span>
+                <span>QUALIDADE EM CADA DETALHE</span>
+            </div>
+
+        </section>
+
+
+        <!-- CARDÁPIO EM DESTAQUE -->
+        <section class="menu-section" id="cardapio">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        NOSSA SELEÇÃO
+                    </span>
+
+                    <h2>
+                        Sabores que <span>encantam.</span>
+                    </h2>
+
+                    <p>
+                        Descubra alguns dos pratos preparados
+                        especialmente para você.
+                    </p>
+
+                </div>
+
+
+                <div class="menu-grid">
+
+                    <article class="food-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800"
+                            alt="Prato gourmet de carne"
+                        >
+
+                        <div class="food-info">
+                            <span>PRATO PRINCIPAL</span>
+                            <h3>Filé Especial</h3>
+                            <p>
+                                Uma combinação de sabores
+                                com ingredientes selecionados.
+                            </p>
+                            <strong>R$ 69,90</strong>
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800"
+                            alt="Massa italiana"
+                        >
+
+                        <div class="food-info">
+                            <span>MASSAS</span>
+                            <h3>Carbonara NOIR</h3>
+                            <p>
+                                Massa especial preparada
+                                com um toque da casa.
+                            </p>
+                            <strong>R$ 49,90</strong>
+                        </div>
+
+                    </article>
+
+
+                    <article class="food-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                            alt="Pizza artesanal"
+                        >
+
+                        <div class="food-info">
+                            <span>ESPECIALIDADE</span>
+                            <h3>Pizza Artesanal</h3>
+                            <p>
+                                Massa artesanal e ingredientes
+                                cuidadosamente selecionados.
+                            </p>
+                            <strong>R$ 59,90</strong>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="menu-action">
+                    <a href="#contato" class="button-dark">
+                        Ver mais informações
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- CARDÁPIO DIGITAL NOIR -->
+<section class="noir-menu" id="cardapio">
+
+    <div class="noir-menu-header">
+        <span class="noir-subtitle">UMA EXPERIÊNCIA ÚNICA</span>
+        <h2>Nosso Cardápio</h2>
+        <p>Explore nossos sabores e escolha sua próxima experiência.</p>
+    </div>
+
+    <div class="noir-menu-controls">
+        <div class="noir-categories" id="noirCategories">
+            <button class="noir-category active" data-category="todos">Todos</button>
+            <button class="noir-category" data-category="entradas">Entradas</button>
+            <button class="noir-category" data-category="principais">Pratos principais</button>
+            <button class="noir-category" data-category="massas">Massas</button>
+            <button class="noir-category" data-category="sobremesas">Sobremesas</button>
+            <button class="noir-category" data-category="bebidas">Bebidas</button>
+        </div>
+
+        <input
+            type="search"
+            id="noirSearch"
+            class="noir-search"
+            placeholder="Pesquisar no cardápio..."
+            aria-label="Pesquisar produtos"
+        >
+    </div>
+
+    <div class="noir-products" id="noirProducts"></div>
+
+</section>
+
+<!-- BOTÃO FLUTUANTE DO CARRINHO -->
+<button class="noir-cart-floating" id="noirOpenCart"
+        aria-label="Abrir carrinho">
+    <span>Meu pedido</span>
+    <span class="noir-cart-count" id="noirCartCount">0</span>
+</button>
+
+<!-- FUNDO DO PAINEL -->
+<div class="noir-cart-overlay" id="noirCartOverlay"></div>
+
+<!-- PAINEL LATERAL DO CARRINHO -->
+<aside class="noir-cart-panel" id="noirCartPanel"
+       aria-label="Carrinho de compras"
+       aria-hidden="true">
+
+    <div class="noir-cart-header">
+        <div>
+            <span class="noir-subtitle">SEU PEDIDO</span>
+            <h2>Carrinho</h2>
+        </div>
+
+        <button class="noir-cart-close" id="noirCloseCart"
+                aria-label="Fechar carrinho">×</button>
+    </div>
+
+    <div class="noir-cart-items" id="noirCartItems">
+        <p class="noir-empty-cart">Seu carrinho está vazio.</p>
+    </div>
+
+    <div class="noir-cart-footer">
+
+        <div class="noir-cart-total">
+            <span>Total</span>
+            <strong id="noirCartTotal">R$ 0,00</strong>
+        </div>
+
+        <button class="noir-checkout-button" id="noirCheckout">
+            Continuar pedido
+        </button>
+
+    </div>
+
+</aside>
+
+<!-- FINALIZAÇÃO DO PEDIDO -->
+<section class="noir-checkout" id="noirCheckoutSection">
+
+    <div class="noir-checkout-content">
+
+        <button class="noir-back-button" id="noirBackToMenu">
+            ← Voltar ao cardápio
+        </button>
+
+        <span class="noir-subtitle">QUASE PRONTO</span>
+        <h2>Finalize seu pedido</h2>
+
+        <form id="noirOrderForm">
+
+            <label for="noirCustomerName">Nome completo</label>
+            <input type="text" id="noirCustomerName"
+                   placeholder="Digite seu nome" required>
+
+            <label for="noirCustomerPhone">Telefone</label>
+            <input type="tel" id="noirCustomerPhone"
+                   placeholder="(00) 00000-0000" required>
+
+            <label for="noirOrderType">Como deseja receber seu pedido?</label>
+            <select id="noirOrderType" required>
+                <option value="delivery">Delivery</option>
+                <option value="retirada">Retirada no restaurante</option>
+                <option value="local">Consumo no local</option>
+            </select>
+
+            <div id="noirAddressGroup">
+                <label for="noirAddress">Endereço de entrega</label>
+                <textarea id="noirAddress"
+                          placeholder="Rua, número, bairro e complemento"></textarea>
+            </div>
+
+            <div class="noir-order-review">
+                <h3>Resumo do pedido</h3>
+                <div id="noirOrderSummary"></div>
+                <div class="noir-review-total">
+                    <span>Total</span>
+                    <strong id="noirReviewTotal">R$ 0,00</strong>
+                </div>
+            </div>
+
+            <button type="submit" class="noir-checkout-button">
+                Confirmar pedido
+            </button>
+
+            <p class="noir-demo-notice">
+                Ambiente demonstrativo. O pedido não será enviado ao restaurante.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+        <!-- SOBRE O RESTAURANTE -->
+        <section class="about-section" id="sobre">
+
+            <div class="container about-content">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000"
+                        alt="Ambiente sofisticado de restaurante"
+                    >
+                </div>
+
+                <div class="about-text">
+
+                    <span class="section-label">
+                        NOSSA ESSÊNCIA
+                    </span>
+
+                    <h2>
+                        A arte de transformar
+                        momentos em <span>memórias.</span>
+                    </h2>
+
+                    <p>
+                        No NOIR, acreditamos que uma boa refeição
+                        vai muito além do sabor.
+                    </p>
+
+                    <p>
+                        Cada detalhe, desde a escolha dos
+                        ingredientes até o atendimento,
+                        é pensado para proporcionar
+                        uma experiência especial.
+                    </p>
+
+                    <a href="#contato" class="button-dark">
+                        Conheça o NOIR
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contact-section" id="contato">
+
+            <div class="container contact-content">
+
+                <span class="section-label">
+                    SUA EXPERIÊNCIA COMEÇA AQUI
+                </span>
+
+                <h2>
+                    Estamos esperando <span>por você.</span>
+                </h2>
+
+                <p>
+                    Faça seu pedido ou venha viver
+                    uma experiência gastronômica conosco.
+                </p>
+
+                <a href="#cardapio" class="button-primary">
+                    Explorar cardápio
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">NOIR<span>.</span></a>
+
+            <p>
+                Gastronomia, qualidade e experiência.
+            </p>
+
+            <span>
+                © <span id="currentYear"></span> NOIR Restaurante.
+                Projeto demonstrativo.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+
+</body>
+</html>
